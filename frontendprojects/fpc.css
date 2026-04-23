@@ -1,0 +1,60 @@
+body{
+    background-color: #F4D04E;
+    justify-items: center;
+    margin-top: 10%;
+    font-family: "Figtree", serif;
+    font-weight: 400;
+    font-style: normal;
+}
+div{
+    width: 350px;
+    height: 510px;
+    background-color: white;
+    padding: 20px;
+    border-top: 1px solid black;
+    border-bottom: 10px solid black;
+    border-left: 1px solid black;
+    border-right: 10px solid black;
+    border-radius: 20px;
+}
+.f{
+    width: 100%;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+.backbone{
+    height: 350px;
+}
+button{
+    margin-top: 20px;
+    background-color: #F4D04E;
+    border:#F4D04E;
+    border-radius: 4px;
+    padding: 10px 15px 10px 15px;
+    max-width: max-content;
+    font-weight: 650;
+    font-size: 16px;
+    
+}
+.lang{
+    color: #6B6B6B;
+}
+.Greg{
+   font-weight: 700;
+   margin: 0;
+   
+}
+.ff{
+    width: 10%;
+    
+}
+.author{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 30px;
+
+}
+.pp{
+    font-weight: 500;
+}
